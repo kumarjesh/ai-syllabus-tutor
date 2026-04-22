@@ -12,6 +12,9 @@ dependencies = [
     "ipywidgets>=8.1.8",
     "langchain>=1.2.15",
     "langgraph>=1.1.8",
+    "pandas>=3.0.2",
+    "plotly>=6.7.0",
+    "pypdf2>=3.0.1",
     "python-dotenv>=1.2.2",
     "streamlit>=1.56.0",
 ]
