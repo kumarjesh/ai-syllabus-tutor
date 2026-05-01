@@ -71,7 +71,6 @@ AITutorProj/
 
 ```bash
 git clone <https://github.com/kumarjesh/ai-syllabus-tutor.git>
-cd AITutorProj
 ```
 
 ---
